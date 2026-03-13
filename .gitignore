@@ -1,0 +1,16 @@
+# OpenCode local state
+.opencode/
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+# Environment / secrets
+.env
+.env.*
+auth.json
+# Node (if using plugins)
+node_modules/
